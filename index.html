@@ -212,7 +212,7 @@ kbd { border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 4p
   <div class="group">
     <button class="icon-btn" id="btn-toc" title="目錄 (T)" aria-controls="toc" aria-expanded="false">☰ <span class="hide-sm">目錄</span></button>
     <button class="icon-btn" id="btn-library" title="書庫 (L)" hidden>📚 <span class="hide-sm">書庫</span></button>
-    <button class="icon-btn" id="btn-open" title="開啟 EPUB 檔 (O)">📂 <span class="hide-sm">開啟</span></button>
+    <button class="icon-btn" id="btn-open" hidden title="開啟 EPUB 檔 (O)">📂 <span class="hide-sm">開啟</span></button>
   </div>
   <div id="book-title"></div>
   <div class="group">
@@ -224,8 +224,8 @@ kbd { border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 4p
         <svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="1.5" y="2.5" width="17" height="15" rx="1.5"/><path d="M10 2.5v15M4 6.5h3.5M4 9.5h3.5M4 12.5h2.5M12.5 6.5H16M12.5 9.5H16M12.5 12.5h2.5"/></svg>
       </button>
     </div>
-    <button class="icon-btn" id="btn-smaller" title="縮小字體 (-)">A−</button>
-    <button class="icon-btn" id="btn-larger" title="放大字體 (+)">A+</button>
+    <button class="icon-btn" id="btn-smaller" hidden title="縮小字體 (-)">A−</button>
+    <button class="icon-btn" id="btn-larger" hidden title="放大字體 (+)">A+</button>
     <button class="icon-btn" id="btn-theme" title="切換深淺色">◐</button>
     <button class="icon-btn" id="btn-help" title="快捷鍵 (?)">?</button>
   </div>
@@ -838,7 +838,6 @@ async function loadLibrary() {
   $('welcome-open').textContent = '開啟電腦中的 EPUB 檔';
   $('welcome-card').classList.add('has-library');
   $('welcome-library').hidden = false;
-  $('btn-library').hidden = false;
   renderLibrary();
   // Open a book right away: ?book=<file> if it is listed in books.json, otherwise the first listed book.
   const wanted = library.books.find((b) => b.file === new URLSearchParams(location.search).get('book'));
