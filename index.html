@@ -2,7 +2,6 @@
 <html lang="zh-TW">
 <head>
 <meta charset="utf-8">
-<!-- CSP: script-src 雜湊須在修改下方 <script> 後重算（見本機 hash.txt） -->
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-6yAbI/b/y5WrmSV71fnJpR8qRDlIBpd1A/GhqSHpUZo='; style-src 'unsafe-inline'; img-src 'self' blob: data:; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>EPUB 閱讀器</title>
@@ -251,7 +250,7 @@ kbd { border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 4p
   <div class="zone right" id="zone-next" title="下一頁" aria-hidden="true">
     <span class="arrow"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></span>
   </div>
-  <div id="status" role="status"><span>載入中…</span></div>
+  <div id="status" role="status"><span>電子書下載中...</span></div>
   <section id="welcome" aria-labelledby="welcome-title">
     <div class="welcome-card" id="welcome-card">
       <svg class="welcome-mark" width="56" height="56" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true">
